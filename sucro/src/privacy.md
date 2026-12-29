@@ -2,113 +2,121 @@
 
 _Last updated: December 29, 2026. Published at https://angadkumar16.github.io/sucro/privacy.html_
 
-I'm Angad Kumar, and I built DiabetesCare as a student in Texas. I'm under 18, so the app is published under my parent's Apple developer account, and the App Store lists my dad as the seller. It's a logbook for people with diabetes and their families. I wrote this policy to explain exactly what happens to your information. The short version: your health data stays on your phone. I don't have a server or accounts, and I never get a copy of your log. You can open this policy in the app from Settings › Privacy Policy.
+I'm Angad Kumar, and I built DiabetesCare as a student in Texas. I'm under 18, so the app is published under my parent's Apple developer account, and the App Store lists my dad as the seller. It's a logbook for people with diabetes and their families.
 
-## What the app keeps on your phone
+TL;DR: All your health data stays on your phone. I don't have a server or accounts. I never see your data, and I don't sell it or share it.
 
-DiabetesCare saves these things in its private storage on your device:
+You can open this policy in the app from Settings › Privacy Policy.
 
-- What you log: glucose readings, carbs, insulin doses, activity, infusion site changes, ketone checks, day tags (like sick or travel), notes, and site or meal photos if you add them.
-- Everyday lists: supplies on hand, open insulin pens or vials, questions for your doctor, foods you added or scanned, and the notes on your school card.
-- Settings: your first name if you enter it, diabetes type, glucose unit, target range and alert levels, insulin action time, appearance, who the app is set up for (kid, teen, adult or caregiver), and which skills have been learned.
+## What is stored on your phone?
+
+DiabetesCare saves these privately on your device:
+
+- What you log: glucose readings, carbs, insulin doses, activity, infusion site changes, ketone checks, day tags (like sick or travel), notes, and any site or meal photos you add.
+- Your lists: supplies, open insulin pens and vials, questions for your doctor, foods you added or scanned, and your school card notes.
+- Your settings: your first name if you enter one, diabetes type, glucose unit, target range, alert levels, insulin action time, how the app looks, who the app is set up for, and which skills you've learned.
 - On a kid's phone, the grown-up's name and phone number, so Get Help can text or call them.
-- On a kid's or teen's phone, the grown-up passcode. The app keeps only a salted hash of it in the device Keychain, never the passcode itself.
+- On a kid's or teen's phone, the grown-up passcode. The app never stores the passcode itself. It stores a scrambled version (a salted hash) in the iPhone Keychain, and the scrambled version can't be turned back into the passcode.
 
-None of this leaves your phone unless you send it somewhere yourself, in one of the ways described below.
+All of this stays on the phone unless you send a copy somewhere yourself, in one of the ways below.
 
-## Apple Health
+## What does the app share with Apple Health?
 
-If you allow it, DiabetesCare will:
+Only what you allow. With your permission, the app:
 
-- save the glucose, carbs, insulin and activity you log to Apple Health
-- read blood glucose from Apple Health, such as readings your CGM app saves there
-- read steps, workouts, sleep and cycle days to show next to your glucose, but only after you turn on Activity & Sleep in Trends
+- writes the glucose, carbs, insulin and workouts you log to Apple Health
+- reads blood glucose from Apple Health, such as readings your CGM app saves there
+- reads steps, workouts, sleep and period days, but only after you turn on Activity & Sleep in Trends
 
-Health data is read and written on your device. I never sell it or use it for ads, and I don't share it with anyone. The app doesn't store Health data in iCloud. You can change these permissions at any time in Settings › Health › Data Access & Devices › DiabetesCare.
+This all happens on your phone, and the app never puts Health data in iCloud. I never sell it or use it for ads. To change these permissions, open the iPhone Settings app and go to Health › Data Access & Devices › DiabetesCare.
 
-## Texts and calls from Get Help
+## What happens when a kid taps Get Help?
 
-When a kid taps Get Help, the app can open a text to their grown-up with a message like "I need help. My glucose is 64 mg/dL." The kid sees the message and taps Send. The app can't send a text by itself. The text goes through your phone's own Messages app and your carrier or iMessage, the same as any text you send. Call buttons work the same way through the Phone app. I don't see these messages or calls.
+The app opens a text message to their grown-up with the details filled in, like "I need help. My glucose is 64 mg/dL." The kid has to tap Send, because the app can't send a text on its own. The text goes out through the phone's Messages app like any other text. The Call button opens the Phone app. I don't get a copy of these texts or calls.
 
-## Food lookup and the camera
+## Does looking up food send anything?
 
-Carb lookup searches a food list built into the app (from USDA FoodData Central). Searching it doesn't send anything.
+Searching for a food sends nothing. The food list and its carb counts are stored inside the app (they come from the U.S. Department of Agriculture's FoodData Central database), so a search never leaves your phone.
 
-Barcode scanning is off until you turn it on. When it's on and you scan or type a barcode, the app sends only that barcode number to Open Food Facts (https://world.openfoodfacts.org), a free public database of packaged foods, to get the product's carbs. Nothing about you or your log is sent with it. Open Food Facts has its own privacy policy, and like any website it can see the IP address the request comes from. The camera is used only to read the barcode, and the camera image stays on your phone.
+Scanning a barcode sends one number. Barcode lookup is off until you turn it on. When you scan or type a barcode, the app sends only that barcode number to Open Food Facts (https://world.openfoodfacts.org), a free online database of packaged foods, and gets back the product's carbs. Nothing about you or your log goes with it. Like any website, Open Food Facts can see the internet (IP) address the request comes from, and its own privacy policy covers that. The camera is used only to read the barcode, and the picture stays on your phone.
 
-## Backups, exports and reports
+## How do backups and exports work?
 
-The app saves a backup every day in its Documents folder on your device, which you can see in the Files app. When you tap Back Up Now, Export or Share Report, you choose where the file goes, like Files, iCloud Drive, AirDrop or Mail. Once a file leaves the app, the privacy terms of wherever you send it apply.
+Daily Backup is off until you turn it on in Settings. When it's on, the app saves one backup file a day in Files › On My iPhone › DiabetesCare › Backups. It keeps the 7 newest files and deletes older ones by itself, so backups don't pile up. These files stay on your phone.
 
-## Feedback and support emails
+Back Up Now, Export Glucose and Share Report each make a file and ask you where to send it, like Files, iCloud Drive, AirDrop or Mail. Once you send a file somewhere, that app or company stores it under its own privacy rules, not mine. For example, a report you email to your doctor is kept by your email provider.
 
-If you use Send Feedback or Contact Support, the app opens your Mail app with a message to diabetescaresupport@gmail.com. Nothing is sent until you tap Send. If you send it, I receive your email address and what you wrote. If you left the version switch on, I also see which app and iOS version you have. I use this only to read your feedback and reply to you. I don't add you to any mailing list, and I don't share your email with anyone. The address is a Gmail account, so Google's privacy policy also applies to those emails. If you'd like your emails deleted, ask at the same address and I'll delete them.
+## What do I get if you email me?
 
-Please don't put glucose readings or other health details in an email. I don't need them to help.
+Send Feedback and Contact Support open your Mail app with a message to diabetescaresupport@gmail.com. Nothing is sent until you tap Send. If you send it, I get your email address and your message. If you leave "Include app and iOS version" switched on, I also see those two version numbers.
 
-## Widgets, Siri, Apple Watch and Spotlight
+I read your email and write back, and that's all I use it for. I won't add you to a mailing list or give your address to anyone. The inbox is a Gmail account, so Google stores these emails under its own privacy policy. I delete emails within a year of our last message, or sooner if you ask.
 
-Widgets, Control Center buttons and the Lock Screen countdown you see while treating a low read a small summary (latest glucose, trend and the active insulin estimate). The app keeps that summary in storage that only its own widgets on your device can read.
+Please don't put glucose readings or other health details in an email. I don't need that information.
 
-Siri and Shortcuts run on your device. Apple handles what you say, and the app only answers with your latest reading or logs what you asked it to.
+## What do widgets and Apple Watch see?
 
-The Apple Watch app gets the same summary directly from your iPhone and sends anything you log on the watch back to your iPhone. This doesn't go through a server.
+Widgets (Control Center buttons count too) and the Lock Screen timer you see while treating a low show your latest glucose, its trend arrow and the insulin on board estimate. The app keeps those numbers in a spot on your phone that only DiabetesCare and its own widgets can open.
 
-Glossary terms and guides are added to Spotlight search on your device. Your log is not.
+Siri and Shortcuts run on your phone. Apple handles what you say out loud. DiabetesCare only answers with your latest reading or logs what you asked it to log.
 
-If your iPhone supports Apple Intelligence, Apple's on-device model can reword the summary of your day. It runs on your iPhone and sends nothing to me. You can turn it off in Settings › Everyday.
+The Apple Watch app gets the same numbers straight from your iPhone and sends anything you log on the watch back to the iPhone. No server is involved.
 
-## Notifications
+Spotlight search on your phone can find glossary terms and guides. It can't find anything in your log.
 
-Glucose alerts and reminders are scheduled on your device. Their content never comes to me.
+On iPhones with Apple Intelligence, Apple's on-device model can reword the summary of your day. It runs on the iPhone and sends nothing to me. You can turn it off in Settings › Everyday.
 
-## Family sharing
+## Where do notifications come from?
 
-The app has a Family screen for sharing readings with family through iCloud, but this version of DiabetesCare doesn't use iCloud, so nothing is shared that way. If a future version turns it on, I'll update this policy before that version is released.
+Glucose alerts and reminders are scheduled on your phone by the app. They never pass through me.
 
-## What I don't do
+## Does the app use iCloud?
 
-The app has no analytics, advertising, tracking or crash-reporting tools. It doesn't collect device identifiers, location, contacts or usage data. And I don't sell or share data with anyone.
+No. The Family screen has a sharing feature meant for a later version, but it's switched off, and this version of the app never sends your data to iCloud. If that changes, I'll update this policy before the new version comes out. (You can still save a backup file to iCloud Drive yourself.)
 
-Apple gives every app developer some information on its own. If you've turned on Share With App Developers in your iPhone's privacy settings, Apple may send me crash reports and basic usage numbers that don't identify you. The App Store also shows me download counts. I don't get anything from your log this way.
+## What doesn't the app do?
 
-## Your age range
+The app doesn't show ads. It has no analytics or crash-reporting tools, and it doesn't track you. It doesn't collect your location, contacts, device ID or how you use the app. I don't sell or share anyone's data.
 
-In places where the law requires it, like Texas, the app asks Apple for your Apple Account's age category: under 13, 13 to 15, 16 to 17, or 18 and over. Apple shows you when this is shared. The app uses it only to suggest a stage during setup (kid, teen or adult). It doesn't save the age category, and I never see it.
+Apple gives every app developer some numbers on its own. If you turned on Share With App Developers in your iPhone's privacy settings, Apple may send me crash reports and usage counts that don't say who you are. The App Store also shows me how many times the app was downloaded. None of this includes anything from your log.
 
-## Children
+## Why does the app ask for my age range?
 
-Families use DiabetesCare, and that includes children under 13. I don't collect personal information from anyone, children included. A kid's log stays on the kid's phone. The only way I could get information from a child is if they email me. If that happens, I'll use the email only to reply once, and then I'll delete it. I won't keep a child's email address or add it to anything. A parent can ask me to delete it sooner. On a kid's phone, risky settings need the grown-up passcode.
+In places where the law requires it, like Texas, the app asks Apple which age group your Apple Account is in: under 13, 13 to 15, 16 to 17, or 18 and over. Apple tells you when it shares this. The app uses it only to suggest kid, teen or adult during setup. It doesn't save your age group, and I never see it.
 
-## How long data is kept
+## What about children?
 
-Your log stays on your phone until you delete it. Settings › Clear All Data deletes everything the app stores on this device, and deleting the app deletes its data too. Anything already saved to Apple Health stays there until you delete it in the Health app. Backup files you saved outside the app stay where you put them. I keep feedback emails only as long as I need them to help you, and never longer than one year after our last message. I'll delete them sooner if you ask. Emails from children are deleted right after I reply.
+DiabetesCare is made for families, and that includes kids under 13. I don't collect personal information from anyone, kids included. A kid's log stays on the kid's phone. The only way a child's information could reach me is an email. If a child emails me, I reply once and then delete the email and the address. A parent can ask me to delete it sooner. On a kid's phone, risky settings need the grown-up passcode.
 
-## Your choices
+## How long is data kept?
 
-You control your data because it's on your device. Everything is in the app, where you can look through it, export it or delete it whenever you want. Apple Health access, barcode lookup, notifications and the camera can each be turned off in Settings.
+Your log stays on your phone until you delete it. Settings › Clear All Data erases everything the app has stored on that phone, and deleting the app does the same. Anything the app saved to Apple Health stays there until you delete it in the Health app. Backup files you moved out of the app stay wherever you put them. I delete emails within a year of our last message, and emails from children right after I reply.
 
-## Consumer health data {#health-data}
+## Health data under state law {#health-data}
 
-Some state laws, like Washington's My Health My Data Act, ask apps for a separate summary of how they handle health information. This is that summary.
+Some state laws, like Washington's My Health My Data Act, ask apps to spell out how they handle health data. Here it is for DiabetesCare.
 
-The health data in DiabetesCare is what you type in or let the app read from Apple Health: glucose, carbs, insulin, ketones, activity, sleep, cycle days, notes and photos. It comes from you and from Apple Health. The app uses it only to show your log, trends, alerts and reminders on your device. I never receive it, and the app doesn't share it with any third party or affiliate. The one thing the app sends out on its own is a barcode number to Open Food Facts when you scan food, and a barcode says nothing about your health.
+The health data in the app is glucose, carbs, insulin, ketones, activity, sleep, period days, notes and photos. It comes from what you type in and, if you allow it, from Apple Health. The app uses it only on your phone, to show your log and run your alerts.
 
-## Your rights
+Nobody else gets it. I never receive it, and the app doesn't send it to any company or affiliate. The only thing the app sends out by itself is a barcode number to Open Food Facts, and a barcode says nothing about your health.
 
-You can see, export or delete everything in the app at any time. You also have rights under laws like the Texas Data Privacy and Security Act and Washington's My Health My Data Act. If you think I have any of your personal or health data, for example in an email you sent, you can ask me what I have, ask me to correct or delete it, or withdraw your consent. Email diabetescaresupport@gmail.com and I'll answer within 45 days. If I say no, you can appeal by replying with "Appeal" in the subject line. I'll answer the appeal within 45 days, and if you still disagree, you can contact your state attorney general. I don't sell personal data, and I don't use it for targeted advertising.
+## What are your rights?
 
-## Security
+Everything in the app is yours to export or delete at any time. Apple Health access, barcode lookup, notifications and the camera can each be switched off in Settings.
 
-Your log is protected by your phone's own encryption and your device passcode. The barcode lookup uses an encrypted HTTPS connection. Since I don't run a server, there's no database of your health data that someone could break into.
+Laws like the Texas Data Privacy and Security Act and Washington's My Health My Data Act also let you ask me what personal data I have about you and ask me to fix or delete it. You can also take back your consent. The only personal data I could ever have is an email you sent me. Email diabetescaresupport@gmail.com and I'll answer within 45 days. If I say no, reply with "Appeal" in the subject line, and I'll answer that within 45 days too. If you still disagree, you can contact your state's attorney general.
 
-## If something goes wrong
+## How is your data protected?
 
-Because I don't hold your log, a break-in on my side can't expose it. If I ever learn that someone got into the support inbox, or that a version of the app exposed health data, I'll tell the people affected, and any authorities the law requires, as soon as I can and within 60 days.
+Your log is protected by your iPhone's encryption and your passcode. Barcode lookups use an encrypted (HTTPS) connection. I don't run a server, so there's no database of health data for anyone to break into.
 
-## Changes to this policy
+## What if something goes wrong?
 
-If I change how the app handles your information, I'll update this page and the date at the top before the new version comes out.
+If I find out that someone got into the support inbox, or that a version of the app leaked health data, I'll tell everyone affected within 60 days. I'll also tell any government office the law requires.
+
+## Will this policy change?
+
+If I change how the app handles your information, I'll update this page and the date at the top before that version comes out.
 
 ## Contact
 
