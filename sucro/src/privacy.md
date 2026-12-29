@@ -78,7 +78,7 @@ No. This version never sends your data to iCloud. The Family screen has a sharin
 
 The app doesn't show ads. It has no analytics or crash-reporting tools, and it doesn't track you. It doesn't collect your location, contacts, device ID or how you use the app. I don't sell or share anyone's data.
 
-Apple sends every app developer a few numbers by itself. If you turned on Share With App Developers in your iPhone's privacy settings, Apple may send me anonymized crash reports and usage counts. The App Store also shows me how many times the app was downloaded. None of this includes anything from your log.
+Apple sends every app developer a few numbers by itself. If you turned on Share With App Developers in your iPhone's privacy settings, Apple may send me crash reports and usage counts that are anonymized. The App Store also shows me how many times the app was downloaded. None of this includes anything from your log.
 
 ## Why does the app ask for my age range?
 

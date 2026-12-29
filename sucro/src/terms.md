@@ -8,7 +8,7 @@ These are the rules for using DiabetesCare. I'm Angad Kumar, a student in Texas,
 
 DiabetesCare is a logbook. It isn't a medical device, and no health authority has reviewed it. It doesn't calculate or suggest insulin doses.
 
-Glucose alerts can arrive late or not at all. Keep the alerts on your CGM, pump or meter switched on, because the app's alerts are a backup to those. Talk to your doctor or diabetes care team before you change your treatment. In an emergency, call 911 or your local emergency number.
+Glucose alerts can arrive late or not at all. Keep the alerts on your CGM, pump or meter switched on. This app's alerts are a backup to those. Talk to your doctor or diabetes care team before you change your treatment. In an emergency, call 911 or your local emergency number.
 
 ## How the numbers are worked out
 

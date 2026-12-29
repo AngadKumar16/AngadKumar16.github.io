@@ -1,8 +1,8 @@
 # Support
 
-Email me at [diabetescaresupport@gmail.com](mailto:diabetescaresupport@gmail.com), or use Settings › Send Feedback in the app. I usually reply within a few days. Please don't include glucose readings or other health details.
+Email me at [diabetescaresupport@gmail.com](mailto:diabetescaresupport@gmail.com), or use Settings › Send Feedback in the app. I usually reply within a few days. Please don't include glucose readings or other health details. Keep those private.
 
-## Common questions
+## Frequently asked questions
 
 ### My CGM readings don't show up
 
