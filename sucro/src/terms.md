@@ -2,7 +2,7 @@
 
 _Last updated: December 29, 2026. Published at https://angadkumar16.github.io/sucro/terms.html_
 
-These terms cover your use of DiabetesCare. I'm Angad Kumar, a student in Texas, and I built the app. It's published under my parent's Apple developer account, so the App Store lists my dad as the seller. Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to any app you get from the App Store. If the two disagree on something Apple's agreement covers, Apple's agreement wins.
+These are the rules for using DiabetesCare. I'm Angad Kumar, a student in Texas, and I built the app. It's published under my parent's Apple developer account, so the App Store lists my dad as the seller. Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to any app you get from the App Store. If the two disagree on something Apple's agreement covers, Apple's agreement wins.
 
 ## It isn't medical advice
 
@@ -12,7 +12,7 @@ Glucose alerts can arrive late or not at all. Keep the alerts on your CGM, pump 
 
 ## How the numbers are worked out
 
-Insulin on board is an estimate of how much rapid-acting insulin from your logged doses is still working. It uses the exponential insulin activity curve published by the open-source Loop and OpenAPS projects, with a peak at 75 minutes and the insulin action time you set in Settings. Basal and mixed insulin aren't counted. The estimate is only as good as the doses you log, and real insulin action varies from person to person and day to day, so don't use it to decide a dose.
+Insulin on board is an estimate of how much rapid-acting insulin from your logged doses is still working. It uses the exponential insulin activity curve published by the open-source Loop and OpenAPS projects, with a peak at 75 minutes and the insulin action time you set in Settings. Basal and mixed insulin aren't counted. If you forget to log a dose, the estimate is wrong. Insulin also works differently from person to person and day to day. Don't use the estimate to decide a dose.
 
 GMI (glucose management indicator) uses the published formula GMI (%) = 3.31 + 0.02392 × average glucose in mg/dL, from Bergenstal and colleagues, Diabetes Care, 2018. Time in range is the share of your readings between the low and high targets you set. Trend arrows come from the change in your readings over the last 15 minutes.
 
@@ -22,19 +22,19 @@ Carb counts in the built-in food list come from USDA FoodData Central. Barcode r
 
 ## Kids and teens
 
-If you're under 18, a parent or guardian should set up the app with you and agree to these terms for you. On a kid's or teen's phone, the grown-up passcode keeps the risky settings under a parent's control.
+If you're under 18, a parent or guardian should set up the app with you and agree to these terms for you. On a kid's or teen's phone, the grown-up passcode is needed to change glucose ranges or delete data.
 
 ## Your data
 
-Your log stays on your device, and the privacy policy (https://angadkumar16.github.io/sucro/privacy.html) explains what happens to your information. Since I never get a copy of your log, I can't recover it if you delete the app or lose your phone. Keep a backup if you want to be safe.
+Your log stays on your phone. The privacy policy (https://angadkumar16.github.io/sucro/privacy.html) lists exactly what the app stores and sends. I never get a copy of your log, so I can't get it back if you delete the app or lose your phone. Use Back Up Now in Settings and move the file to iCloud Drive or a computer.
 
 ## Using the app
 
-You can use DiabetesCare for your own care or for someone you look after. Please don't copy, resell or reverse engineer the app, except where the law allows it.
+You can use DiabetesCare for your own care or for someone you look after. Don't copy or resell the app. Don't reverse engineer it unless the law lets you.
 
 ## No warranty
 
-DiabetesCare is provided "as is." I work hard on it, but I can't promise it will always work or that what it shows is always right. To the extent the law allows, I'm not responsible for harm that comes from using the app or from relying on what it shows. Some places don't allow these limits, so they may not apply to you.
+DiabetesCare is provided "as is." I can't promise it will always work or that its numbers are always right. As far as the law allows, I'm not responsible for harm from using the app or trusting its numbers. Some states don't allow this limit, so it may not apply to you.
 
 ## Data sources and credits
 
@@ -50,7 +50,7 @@ The laws of Texas and the United States govern these terms.
 
 ## Changes
 
-If I change these terms, I'll update this page and the date at the top.
+When I change these terms, I'll update this page and its date.
 
 ## Contact
 

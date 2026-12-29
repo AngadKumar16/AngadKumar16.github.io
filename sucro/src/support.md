@@ -10,7 +10,7 @@ Make sure your CGM app saves glucose to Apple Health. Then allow DiabetesCare to
 
 ### Where is my data stored?
 
-On your phone. I don't have a server, so I never see it. The [privacy policy](privacy.html) has the details.
+On your phone. I don't have a server, so I never see it. The [privacy policy](privacy.html) lists what the app stores and sends.
 
 ### How do I delete my data?
 
