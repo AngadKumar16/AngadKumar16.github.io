@@ -2,7 +2,7 @@
 
 _Last updated: December 29, 2026. Published at https://angadkumar16.github.io/sucro/terms.html_
 
-These terms cover your use of DiabetesCare. Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to any app you get from the App Store. If the two disagree on something Apple's agreement covers, Apple's agreement wins.
+These terms cover your use of DiabetesCare. I'm Angad Kumar, a student in Texas, and I built the app. It's published under my parent's Apple developer account, so the App Store lists my dad as the seller. Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to any app you get from the App Store. If the two disagree on something Apple's agreement covers, Apple's agreement wins.
 
 ## It isn't medical advice
 

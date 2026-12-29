@@ -2,7 +2,7 @@
 
 _Last updated: December 29, 2026. Published at https://angadkumar16.github.io/sucro/privacy.html_
 
-I'm Angad Kumar, and I built DiabetesCare as a student in Texas. It's a logbook for people with diabetes and their families. I wrote this policy to explain exactly what happens to your information. The short version: your health data stays on your phone. I don't have a server or accounts, and I never get a copy of your log. You can open this policy in the app from Settings › Privacy Policy.
+I'm Angad Kumar, and I built DiabetesCare as a student in Texas. I'm under 18, so the app is published under my parent's Apple developer account, and the App Store lists my dad as the seller. It's a logbook for people with diabetes and their families. I wrote this policy to explain exactly what happens to your information. The short version: your health data stays on your phone. I don't have a server or accounts, and I never get a copy of your log. You can open this policy in the app from Settings › Privacy Policy.
 
 ## What the app keeps on your phone
 
@@ -71,6 +71,10 @@ The app has a Family screen for sharing readings with family through iCloud, but
 The app has no analytics, advertising, tracking or crash-reporting tools. It doesn't collect device identifiers, location, contacts or usage data. And I don't sell or share data with anyone.
 
 Apple gives every app developer some information on its own. If you've turned on Share With App Developers in your iPhone's privacy settings, Apple may send me crash reports and basic usage numbers that don't identify you. The App Store also shows me download counts. I don't get anything from your log this way.
+
+## Your age range
+
+In places where the law requires it, like Texas, the app asks Apple for your Apple Account's age category: under 13, 13 to 15, 16 to 17, or 18 and over. Apple shows you when this is shared. The app uses it only to suggest a stage during setup (kid, teen or adult). It doesn't save the age category, and I never see it.
 
 ## Children
 
