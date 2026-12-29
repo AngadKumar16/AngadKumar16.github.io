@@ -2,7 +2,7 @@
 
 _Last updated: December 29, 2026. Published at https://angadkumar16.github.io/sucro/privacy.html_
 
-I'm Angad Kumar, and I built DiabetesCare as a student in Texas. It's a logbook for people with diabetes and their families. I wrote this policy to explain exactly what happens to your information. The short version: your health data stays on your phone. I don't have a server or accounts, and I never get a copy of your log.
+I'm Angad Kumar, and I built DiabetesCare as a student in Texas. It's a logbook for people with diabetes and their families. I wrote this policy to explain exactly what happens to your information. The short version: your health data stays on your phone. I don't have a server or accounts, and I never get a copy of your log. You can open this policy in the app from Settings › Privacy Policy.
 
 ## What the app keeps on your phone
 
@@ -74,19 +74,33 @@ Apple gives every app developer some information on its own. If you've turned on
 
 ## Children
 
-Families use DiabetesCare, and that includes children under 13. I don't collect personal information from anyone, children included. A kid's log stays on the kid's phone. The only way I could get any information from a child is if they send me an email. If that happens, I'll use it only to reply. A parent can ask me to delete it. On a kid's phone, risky settings need the grown-up passcode.
+Families use DiabetesCare, and that includes children under 13. I don't collect personal information from anyone, children included. A kid's log stays on the kid's phone. The only way I could get information from a child is if they email me. If that happens, I'll use the email only to reply once, and then I'll delete it. I won't keep a child's email address or add it to anything. A parent can ask me to delete it sooner. On a kid's phone, risky settings need the grown-up passcode.
 
 ## How long data is kept
 
-Your log stays on your phone until you delete it. Settings › Clear All Data deletes everything the app stores on this device, and deleting the app deletes its data too. Anything already saved to Apple Health stays there until you delete it in the Health app. Backup files you saved outside the app stay where you put them. I keep feedback emails only as long as I need them to help you, and I'll delete them sooner if you ask.
+Your log stays on your phone until you delete it. Settings › Clear All Data deletes everything the app stores on this device, and deleting the app deletes its data too. Anything already saved to Apple Health stays there until you delete it in the Health app. Backup files you saved outside the app stay where you put them. I keep feedback emails only as long as I need them to help you, and never longer than one year after our last message. I'll delete them sooner if you ask. Emails from children are deleted right after I reply.
 
 ## Your choices
 
-You control your data because it's on your device. Everything is in the app, where you can look through it, export it or delete it whenever you want. Apple Health access, barcode lookup, notifications and the camera can each be turned off in Settings. If you've emailed me and want to know what I have or want it deleted, email me and I'll take care of it.
+You control your data because it's on your device. Everything is in the app, where you can look through it, export it or delete it whenever you want. Apple Health access, barcode lookup, notifications and the camera can each be turned off in Settings.
+
+## Consumer health data {#health-data}
+
+Some state laws, like Washington's My Health My Data Act, ask apps for a separate summary of how they handle health information. This is that summary.
+
+The health data in DiabetesCare is what you type in or let the app read from Apple Health: glucose, carbs, insulin, ketones, activity, sleep, cycle days, notes and photos. It comes from you and from Apple Health. The app uses it only to show your log, trends, alerts and reminders on your device. I never receive it, and the app doesn't share it with any third party or affiliate. The one thing the app sends out on its own is a barcode number to Open Food Facts when you scan food, and a barcode says nothing about your health.
+
+## Your rights
+
+You can see, export or delete everything in the app at any time. You also have rights under laws like the Texas Data Privacy and Security Act and Washington's My Health My Data Act. If you think I have any of your personal or health data, for example in an email you sent, you can ask me what I have, ask me to correct or delete it, or withdraw your consent. Email diabetescaresupport@gmail.com and I'll answer within 45 days. If I say no, you can appeal by replying with "Appeal" in the subject line. I'll answer the appeal within 45 days, and if you still disagree, you can contact your state attorney general. I don't sell personal data, and I don't use it for targeted advertising.
 
 ## Security
 
 Your log is protected by your phone's own encryption and your device passcode. The barcode lookup uses an encrypted HTTPS connection. Since I don't run a server, there's no database of your health data that someone could break into.
+
+## If something goes wrong
+
+Because I don't hold your log, a break-in on my side can't expose it. If I ever learn that someone got into the support inbox, or that a version of the app exposed health data, I'll tell the people affected, and any authorities the law requires, as soon as I can and within 60 days.
 
 ## Changes to this policy
 
