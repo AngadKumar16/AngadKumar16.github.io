@@ -78,7 +78,7 @@ No. This version never sends your data to iCloud. The Family screen has a sharin
 
 The app doesn't show ads. It has no analytics or crash-reporting tools, and it doesn't track you. It doesn't collect your location, contacts, device ID or how you use the app. I don't sell or share anyone's data.
 
-Apple sends every app developer a few numbers by itself. If you turned on Share With App Developers in your iPhone's privacy settings, Apple may send me crash reports and usage counts that don't say who you are. The App Store also shows me how many times the app was downloaded. None of this includes anything from your log.
+Apple sends every app developer a few numbers by itself. If you turned on Share With App Developers in your iPhone's privacy settings, Apple may send me anonymized crash reports and usage counts. The App Store also shows me how many times the app was downloaded. None of this includes anything from your log.
 
 ## Why does the app ask for my age range?
 
@@ -116,8 +116,10 @@ If someone breaks into the support inbox, or a version of the app leaks health d
 
 ## Will this policy change?
 
-Yes, sometimes. When I change what the app does with your data, I'll update this page and its date. The app will also show a notice saying what changed the first time you open the new version.
+Yes, sometimes. When I change this policy, I'll update this page and its date. The app will also show a notice saying what changed the first time you open the new version.
 
 ## Contact
 
 Questions about this policy: diabetescaresupport@gmail.com.
+
+Please send me feedback too. If something breaks, confuses you or is missing, tap Settings › Send Feedback in the app or email me. I read every message and use it to fix and improve the app as fast as I can.

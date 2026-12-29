@@ -2,11 +2,11 @@
 
 _Last updated: December 29, 2026. Published at https://angadkumar16.github.io/sucro/terms.html_
 
-These are the rules for using DiabetesCare. I'm Angad Kumar, a student in Texas, and I built the app. It's published under my parent's Apple developer account, so the App Store lists my dad as the seller. Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to any app you get from the App Store. If the two disagree on something Apple's agreement covers, Apple's agreement wins.
+These are the rules for using DiabetesCare. I'm Angad Kumar, a student in Texas, and I built the app. It's published under my parent's Apple developer account, so the App Store lists my dad as the seller.
 
 ## It isn't medical advice
 
-DiabetesCare is a logbook. It isn't a medical device, and no health authority has reviewed it. It never tells you how much insulin to take.
+DiabetesCare is a logbook. It isn't a medical device, and no health authority has reviewed it. It doesn't calculate or suggest insulin doses.
 
 Glucose alerts can arrive late or not at all. Keep the alerts on your CGM, pump or meter switched on, because the app's alerts are a backup to those. Talk to your doctor or diabetes care team before you change your treatment. In an emergency, call 911 or your local emergency number.
 
@@ -50,7 +50,7 @@ The laws of Texas and the United States govern these terms.
 
 ## Changes
 
-When I change these terms, I'll update this page and its date.
+When I change these terms, I'll update this page and its date. The app will also show a notice saying what changed the first time you open the new version.
 
 ## Contact
 
