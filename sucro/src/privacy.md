@@ -42,7 +42,7 @@ Scanning a barcode sends one number. Barcode lookup is off until you turn it on.
 
 ## How do backups and exports work?
 
-Daily Backup is off until you turn it on in Settings. When it's on, the app saves one backup file a day in Files › On My iPhone › DiabetesCare › Backups. It keeps the 7 newest files and deletes older ones by itself, so backups don't pile up. These files stay on your phone.
+Daily Backup is on unless you turn it off in Settings. It saves one backup file a day in Files › On My iPhone › DiabetesCare › Backups. It keeps the 7 newest files and deletes older ones by itself, so backups don't pile up. These files stay on your phone.
 
 Back Up Now, Export Glucose and Share Report each make a file and ask you where to send it, like Files, iCloud Drive, AirDrop or Mail. When you send a file to another app, that app's company keeps it under its own rules. For example, if you email a report to your doctor, your email provider keeps a copy.
 
